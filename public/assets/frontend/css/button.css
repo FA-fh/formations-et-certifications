@@ -1,0 +1,243 @@
+/* button edit question */
+.buttoE {
+    position: relative;
+    border-radius: 30px;
+    width: 150px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    border: 1px solid #857df0;
+    background-color: #857df0;
+    overflow: hidden;
+  }
+  
+  .buttoE,
+  .button__icon,
+  .button__text {
+    transition: all 0.3s;
+  }
+  
+  .buttoE .button__text {
+    transform: translateX(35px);
+    color: #fff;
+    font-weight: 600;
+  }
+  
+  .buttoE .button__icon {
+    position: absolute;
+    transform: translateX(109px);
+    height: 100%;
+    width: 36px;
+    background-color: #726cc6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .buttoE .svg {
+    width: 20px;
+  }
+  
+  .buttoE:hover {
+    background: #726cc6;
+  }
+  
+  .buttoE:hover .button__text {
+    color: transparent;
+  }
+  
+  .buttoE:hover .button__icon {
+    width: 148px;
+    transform: translateX(0);
+  }
+  
+  .buttoE:active .button__icon {
+    background-color: #726cc6;
+  }
+  
+  .buttoE:active {
+    border: 1px solid #726cc6;
+  }
+  
+  
+  
+  
+  
+  
+  
+  /* delete button */
+  .butto {
+      position: relative;
+      border-radius: 30px;
+      width: 150px;
+      height: 40px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      border: 1px solid #cc0000;
+      background-color: #e50000;
+      overflow: hidden;
+    }
+    
+    .butto,
+    .button__icon,
+    .button__text {
+      transition: all 0.3s;
+    }
+    
+    .butto .button__text {
+      transform: translateX(35px);
+      color: #fff;
+      font-weight: 600;
+    }
+    
+    .butto .button__icon {
+      position: absolute;
+      transform: translateX(109px);
+      height: 100%;
+      width: 36px;
+      background-color: #cc0000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .butto .svg {
+      width: 20px;
+    }
+    
+    .butto:hover {
+      background: #cc0000;
+    }
+    
+    .butto:hover .button__text {
+      color: transparent;
+    }
+    
+    .butto:hover .button__icon {
+      width: 148px;
+      transform: translateX(0);
+    }
+    
+    .butto:active .button__icon {
+      background-color: #b20000;
+    }
+    
+    .butto:active {
+      border: 1px solid #b20000;
+    }
+    
+  
+  
+  
+  /* view button */
+  .buttoV {
+    position: relative;
+    border-radius: 30px;
+    width: 150px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    border: 1px solid #034f78;
+    background-color: #0284C7;
+    overflow: hidden;
+  }
+  
+  .buttoV,
+  .button__icon,
+  .button__text {
+    transition: all 0.3s;
+  }
+  
+  .buttoV .button__text {
+    transform: translateX(35px);
+    color: #fff;
+    font-weight: 600;
+  }
+  
+  .buttoV .button__icon {
+    position: absolute;
+    transform: translateX(109px);
+    height: 100%;
+    width: 36px;
+    background-color: #034f78;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .buttoV .svg {
+    width: 20px;
+  }
+  
+  .buttoV:hover {
+    background: #0284C7;
+  }
+  
+  .buttoV:hover .button__text {
+    color: transparent;
+  }
+  
+  .buttoV:hover .button__icon {
+    width: 148px;
+    transform: translateX(0);
+  }
+  
+  .buttoV:active .button__icon {
+    background-color: #034f78;
+  }
+  
+  .buttoV:active {
+    border: 1px solid #034f78;
+  }
+  
+  
+  
+  
+  
+  /*Button create exam*/
+  .btnCE{
+    color: white;
+    background-color: #7971EA;
+    font-weight: bold;
+  }
+  
+  
+  
+  .listS{
+     color: black;
+     text-indent: 10px;
+  }
+  
+  
+  
+  
+  .titl1{
+    color: #7971EA;
+    text-align: center;
+  }
+  
+  
+  /*Table*/
+  .thead{
+    color: black;
+    background-color: #CDCAF6;
+  }
+  
+  .tbody{
+    color: #808080;
+  }
+  
+  
+  .table2{
+    color: black;
+  }
+  
+  
+  
+  /*MEMES*/
+  .memes{
+    width: 40%;
+  }

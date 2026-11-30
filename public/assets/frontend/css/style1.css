@@ -1,0 +1,140 @@
+
+/* 
+
+.txt1 h2{
+    color: black;
+} */
+
+
+/* .txt1{
+    content: center;
+    margin-left: 200px;
+    margin-top: 1px;
+    width: 100%;
+} */
+
+.txt1 #courseContent {
+    width: 100%;
+  }
+
+.txt1 input{
+    border-radius: 3px;
+}
+
+#listS{
+    align-items: baseline;
+    color: black;
+}
+
+#titl1{
+    color: blueviolet;
+}
+
+
+
+
+
+.main-banner .item-0 {
+    font-size: 1.5em; /* Adjust this value to make the text larger or smaller */
+  }
+  
+  .main-banner .item-0 h2 {
+    font-size: 1.5em; /* Adjust this value for the heading */
+    color: black; /* Ensure the color is black as specified */
+  }
+  
+  .main-banner .item-0 label {
+    font-size: 1em; /* Adjust this value for labels */
+  }
+  
+  .main-banner .item-0 input[type="text"],
+  .main-banner .item-0 textarea,
+  .main-banner .item-0 input[type="file"] {
+    font-size: 1em; /* Adjust this value for input fields and textarea */
+  }
+  
+  .main-banner .item-0 .add-course-btn {
+    font-size: 1em; /* Adjust this value for the button */
+    padding: 10px 20px; /* Adjust padding for better button appearance */
+    background-color: #6556ca; /* Button background color */
+    color: white; /* Button text color */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Cursor pointer on hover */
+  }
+  
+  .main-banner .item-0 .add-course-btn:hover {
+    background-color: #6556ca; /* Button background color on hover */
+  }
+
+
+  .main-banner .item-0 .add-quiz-btn {
+    font-size: 1em; /* Adjust this value for the button */
+    padding: 10px 20px; /* Adjust padding for better button appearance */
+    background-color: #6556ca; /* Button background color */
+    color: white; /* Button text color */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Cursor pointer on hover */
+  }
+  
+  .main-banner .item-0 .add-quiz-btn:hover {
+    background-color: #6556ca; /* Button background color on hover */
+  }
+
+  .main-banner .item-0 .btnCE {
+    font-size: 1em; /* Adjust this value for the button */
+    padding: 10px 20px; /* Adjust padding for better button appearance */
+    background-color: #6556ca; /* Button background color */
+    color: white; /* Button text color */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Cursor pointer on hover */
+  }
+  
+  .main-banner .item-0 .btnCE:hover {
+    background-color: #6556ca; /* Button background color on hover */
+  }
+  
+  .main-banner .item-0 table {
+    width: 100%; /* Full width table */
+    margin-top: 20px; /* Space above the table */
+  }
+  
+  .main-banner .item-0 td {
+    padding: 10px; /* Padding inside table cells */
+  }
+  
+
+  .btn3{
+    font-size: 1em; /* Adjust this value for the button */
+    padding: 10px 20px; /* Adjust padding for better button appearance */
+    background-color: #6556ca; /* Button background color */
+    color: white; /* Button text color */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Cursor pointer on hover */
+  }
+
+  .btn3:hover{
+    background-color: #6556ca; /* Button background color on hover */
+  }
+
+  .btn1{
+    font-size: 1em; /* Adjust this value for the button */
+    padding: 10px 20px; /* Adjust padding for better button appearance */
+    background-color: #6556ca; /* Button background color */
+    color: white; /* Button text color */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Cursor pointer on hover */
+  }
+
+  .btn1:hover{
+    background-color: #6556ca; /* Button background color on hover */
+  }
+
+
+  .btnV{
+    background-color: #7d70d1;
+  }

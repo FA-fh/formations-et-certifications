@@ -1,0 +1,79 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  .container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .content {
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 0px;
+    padding-top: 0px;
+    align-items: center;
+  }
+  .next-btn {
+    align-self: flex-end;
+    margin: 20px;
+  }
+
+
+  .picture img {
+    max-width: 60%;
+    height: auto;
+    transition: transform 0.3s;
+  }
+
+  .picture img:hover {
+    transform: scale(1.1);
+  }
+
+
+  .picture {
+    text-align: center; /* Center the image horizontally */
+}
+
+.picture img {
+    max-width: 100%; /* Ensure the image doesn't exceed its container width */
+    height: auto; /* Maintain aspect ratio */
+}
+
+.content {
+    padding: 0 20px; /* Add padding to the content */
+}
+
+
+.row {
+  display: flex; /* Use flexbox for the row */
+}
+
+.col-md-6 {
+  flex: 1; /* Each column takes up equal space */
+}
+
+.d-flex {
+  display: flex; /* Use flexbox for alignment */
+}
+
+.align-items-center {
+  align-items: center; /* Vertically center the content */
+}
+
+.picture img {
+  max-width: 100%; /* Ensure the image doesn't exceed its container width */
+  height: auto; /* Maintain aspect ratio */
+}
+
+.content {
+  padding: 0 20px; /* Add padding to the content */
+  font-size: 2em; /* Increase the font size */
+}
+
+.container .content {
+  padding: 0 20px; /* Add padding to the content */
+  font-size: 1.2em; /* Increase the font size */
+}
