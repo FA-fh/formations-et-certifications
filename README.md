@@ -131,11 +131,6 @@ Avant le premier commit, vérifiez que le dépôt exclut les fichiers locaux ou 
 
 Le projet utilise des migrations Laravel pour créer le schéma d’une base vierge. Les ressources statiques nécessaires à l’application peuvent être conservées dans `public/assets/` après vérification de leur origine et de leur taille.
 
-## Équipe
-
-- Hafsa FARAH
-- Siham JARDI
-
 ## À propos de Laravel
 
 Laravel est un framework d’application web doté d’une syntaxe expressive. Il fournit des outils pour construire des applications web, notamment le routage, l’injection de dépendances, l’accès aux bases de données via Eloquent, les migrations, les files d’attente et la diffusion d’événements.
@@ -181,3 +176,4 @@ Pour signaler une vulnérabilité dans Laravel, consultez les [consignes de séc
 ## Licence
 
 Le framework Laravel est distribué sous licence [MIT](https://opensource.org/licenses/MIT). La licence de cette application reste à définir par l’équipe du projet avant toute redistribution publique.
+
